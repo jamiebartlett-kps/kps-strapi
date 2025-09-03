@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_promo_promo_bar_entries",
+  "info": {
+    "displayName": "PromoBarEntry"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

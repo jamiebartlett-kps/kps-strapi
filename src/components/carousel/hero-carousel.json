@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_carousel_hero_carousels",
+  "info": {
+    "displayName": "Hero Carousel"
+  },
+  "options": {},
+  "attributes": {
+    "uuid": {
+      "type": "string"
+    },
+    "speed": {
+      "type": "integer"
+    },
+    "slides": {
+      "type": "component",
+      "component": "carousel.hero-slide",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_promo_promo_bars",
+  "info": {
+    "displayName": "PromoBar"
+  },
+  "options": {},
+  "attributes": {
+    "background": {
+      "type": "string",
+      "required": true,
+      "regex": "^#(?:[0-9a-fA-F]{3}){1,2}$"
+    },
+    "entries": {
+      "type": "component",
+      "component": "promo.promo-bar-entry",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

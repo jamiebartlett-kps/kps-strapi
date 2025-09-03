@@ -1,0 +1,1 @@
+docker buildx build --platform linux/amd64 -t europe-west2-docker.pkg.dev/kps-bifrost/kps-bifrost/strapi-custom:latest --push .
